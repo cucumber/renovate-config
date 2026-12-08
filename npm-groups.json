@@ -27,6 +27,16 @@
         "@types/sinon",
         "@types/sinon-chai"
       ]
+    },
+    {
+      "groupName": "vscode-languageserver ecosystem",
+      "matchPackageNames": [
+        "vscode-jsonrpc",
+        "vscode-languageclient",
+        "vscode-languageserver",
+        "vscode-languageserver-protocol",
+        "vscode-languageserver-types"
+      ]
     }
   ]
 }
